@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venkovní rostliny</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", sans-serif;
+            background: #bbcebe;
+            color: #334d40;
+        }
+
+        header {
+            padding: 30px 20px;
+            text-align: center;
+            background: #8a9e8a;
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            color: #f6f9f6;
+        }
+
+        .content {
+            max-width: 900px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        .plant {
+            display: flex;
+            gap: 15px;
+            background: white;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+            border-left: 6px solid #8a9e8a;
+            transition: 0.2s;
+        }
+
+        .plant:hover {
+            transform: scale(1.01);
+        }
+
+        .plant img {
+            width: 120px;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .plant-text {
+            padding: 10px;
+        }
+
+        .plant-text h3 {
+            margin-bottom: 5px;
+            color: #334d40;
+        }
+
+        .tips {
+            margin-top: 25px;
+            padding: 15px;
+            background: #e8f5e9;
+            border-radius: 10px;
+        }
+
+        footer {
+            text-decoration: none;
+            text-align: center;
+            padding: 12px;
+            background: #8a9e8a;
+            color: rgb(255, 255, 255);
+            margin-top: 20px;
+        }
+
+        footer a{
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Venkovní rostliny 🌿</h1>
+</header>
+
+<div class="content">
+
+    <div class="plant">
+        <img src="https://www.havlis.cz/data/USR_001_ZBOZI/1457_1.jpeg" alt="Levandule">
+        <div class="plant-text">
+            <h3>Levandule</h3>
+            <p>Je rod rostlin patřící do čeledi hluchavkovité (Lamiaceae). Obsahuje okolo 40 druhů (včetně kříženců). Jsou to obvykle polokeře, někdy jen vytrvalé byliny a kvetou fialovým, bílým nebo růžovým květem. Rod je znám především pro svou nezaměnitelnou vůni. Bývají často pěstovány v kultuře, v českých podmínkách se nejčastěji pěstuje druh levandule úzkolistá, známá též jako levandule lékařská.
+        </div>
+    </div>
+
+    <div class="plant">
+        <img src="https://cdn.truhlikov.cz/content/images/product/ruze-d-austin-james-galway-vyska-125-150cm-kvetinac-10-litru-kuzel_63394.jpg?width=768" alt="Růže">
+        <div class="plant-text">
+            <h3>Růže</h3>
+            <p>Je rod keřovitých rostlin z čeledi růžovitých s více než 100 druhy, které se v přírodě vyskytují na severní polokouli, nejvíce v oblasti mírného pásu Eurasie, méně též v Severní Americe. Jsou to většinou světlomilné opadavé keře obloukovitého, prutnatého nebo plazivého habitu, některé rostou i jako opíravé liány. </p>
+        </div>
+    </div>
+
+    <div class="plant">
+        <img src="https://images.pexels.com/photos/33942031/pexels-photo-33942031.jpeg" alt="Slunečnice">
+        <div class="plant-text">
+            <h3>Slunečnice</h3>
+            <p>je rod vysokých bylin z čeledi hvězdnicovitých. Celý rod obsahuje přibližně 55 až 67 druhů, dva z nich, slunečnice roční a slunečnice topinambur, se pěstují po celém světě. V Česku se můžeme běžně setkat s pěti druhy a s jedním křížencem.
+                Vysoká rostlina milující slunce. Ideální pro letní zahrady. Mezi slunečnicemi nalezneme jednoleté i vytrvalé rostliny. Mají silný, chlupatý stonek s velkými, řapíkatými, zubatými listy. Níže rostoucí listy jsou střídavé, oválné nebo srdčité, listy při vrcholu stonku jsou užší a střídavé. Dosahují i značné výšky, 60 – 400 cm.
+            </p>
+        </div>
+    </div>
+
+    <div class="tips">
+        <h2>Tipy pro pěstování</h2>
+        <p>Základem úspěšného pěstování je výběr rostlin podle světla: slunná místa svědčí bylinkám a muškátům, stín zase kapradinám a hostám. Zalévejte raději vydatněji a méně často, ideálně ráno nebo večer, aby se voda neodpařila. Od jara do poloviny srpna rostliny pravidelně hnojte, poté už je nechte vyzrát na zimu. Pokud s pěstováním začínáte, vsaďte na nenáročné ředkvičky, saláty nebo aksamitníky, které jsou odolné a rostou téměř samy.</p>
+    </div>
+
+</div>
+
+
+</body>
+<footer>
+    <a href="index.html">zpatky na hl. stranu</a>
+</footer>
+</html>

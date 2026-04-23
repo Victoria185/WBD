@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokojové rostliny</title>
+  <style>
+    .tab-switch, .tabs p { display: none; }
+    #zivot:checked ~ .zivot { display: block; }
+    #puvod:checked ~ .puvod { display: block; }
+    #historie:checked ~ .historie { display: block; } 
+
+    body {margin: 0;}
+
+    section {
+      background-color: #8a9e8a;
+      padding: 12px;
+      color: white;
+    }
+
+    h1 { text-align: center;}
+    h2 { text-align: center;}
+
+    .tabs {
+      max-width: 800px;
+      margin: 60px auto;
+      color: black;
+    }
+
+    .tabs p {
+      padding: 12px;
+      background-color: gainsboro;
+      border: 5px solid rgb(187, 165, 144);
+      border-radius: 24px;
+      margin: 0;
+      font-size: 24px;
+      line-height: 150%;
+      min-height: 200px;
+    }
+
+    img {
+      float: left;
+      height: 180px;
+      margin-right: 12px;
+    }
+
+    .intro {
+      text-align: center;
+      max-width: 800px;
+      margin: 20px auto;
+      font-size: 18px;
+    }
+
+    .tab-head {
+      padding: 12px;
+      background-color: gainsboro;
+      border: 5px solid rgb(187, 165, 144);
+      border-radius: 24px 24px 0 0;
+      display: inline-block;
+      position: relative;
+      top: 5px;
+      left: 20px;
+      cursor: pointer;
+    }
+
+    .tab-switch:checked + label { border-bottom-color: gainsboro; }
+
+    /* ===== AKORDEON – nový vzhled ===== */
+
+    .akordeon p {
+      max-height: 0;
+      overflow: hidden;
+      background: linear-gradient(135deg, gainsboro, #e8e8e8);
+      color: black;
+      max-width: 800px;
+      padding: 0 12px;
+      margin: 0 auto;
+      border-radius: 0;
+      transition: max-height 0.25s ease, padding 0.25s ease, border-radius 0.25s ease;
+    }
+
+    .akordeon input { display: none;}
+
+    .akordeon label {
+      cursor: pointer;
+      background: linear-gradient(135deg, gainsboro, #d6d6d6);
+      color: black;
+      display: block;
+      max-width: 800px;
+      padding: 12px;
+      margin: auto;
+      border-radius: 10px;
+      transition: 0.2s;
+    }
+
+    .akordeon label:hover {
+      background: linear-gradient(135deg, #f0f0f0, gainsboro);
+    }
+
+    /* OTEVŘENÝ STAV */
+    input[type="checkbox"]:checked + p {
+      max-height: 140px;
+      padding: 12px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, gainsboro, #cfcfcf);
+    }
+
+    footer {
+      text-decoration: none;
+      text-align: center;
+      background: #8a9e8a;
+    }
+
+    footer a{
+      color: #fff;
+    }
+
+  </style>
+</head>
+<body>
+
+<section>
+  <h1>Pokojové rostliny</h1>
+  <h2>pro začátečníky</h2>
+
+  <div class="intro">
+    Pokojové rostliny jsou skvělý způsob, jak si zútulnit domov a přinést do něj kousek přírody.
+  </div>
+
+  <div class="tabs">
+
+    <input type="radio" name="tab-switch" class="tab-switch" id="zivot">
+    <label class="tab-head" for="zivot">Chlorophytum</label>
+
+    <input type="radio" name="tab-switch" class="tab-switch" id="puvod">
+    <label class="tab-head" for="puvod">Alocasia</label>
+
+    <input type="radio" name="tab-switch" class="tab-switch" id="historie">
+    <label class="tab-head" for="historie">Calathea</label>
+
+    <p class="zivot">
+      <img src="https://i0.wp.com/deepgreenpermaculture.com/wp-content/uploads/2024/04/Spider-plant-180259.png?ssl=1">
+      Zelenec je ideální rostlina pro začátečníky, možná i proto, že pochází z Jižní Afriky, a tak má dáno do vínku vydržet ledacos. Nejznámějším zástupcem tohoto rodu je Chlorophytum Comosum, takzvaný zelenec. Zelenec je také známý tím, že je jednou z rostlin, která čistí vzduch.
+    </p>
+
+    <p class="puvod">
+      <img src="https://www.shutterstock.com/image-photo/beautiful-indoor-plant-brightly-colored-600nw-2723285491.jpg">
+      Alocasie nesnese přímé slunce na jižní straně, ale zároveň potřebuje velké množství rozptýleného světla. Mladé rostlinky a řízky potřebují světla více než starší, odolné rostliny. Substrát vyhovuje mírně vlhký, můžete i nechat proschnout, když je vysoká vlhkost vzduchu.
+    </p>
+
+    <p class="historie">
+      <img src="https://plantizia.cz/wp-content/uploads/2026/02/calathea-velvet-glory-plantizia.jpg">
+      Calathea stejně jako rostliny Maranthy mají přezdívku „Prayer plant“ a to díky denním pohybům, zvaným „nyctinasty“. Nyctinasty je cirkadiánní, rytmický, nastický pohyb vyšších rostlin v reakci na nástup temnoty nebo „spaní“ rostliny.
+    </p>
+
+  </div>
+
+  <div class="akordeon">
+
+    <label for="tip1">Tip na péči 🌱</label>
+    <input type="checkbox" id="tip1">
+    <p>Pro úspěšné pěstování pokojovek je klíčová pravidelná kontrola vlhkosti substrátu (zalévat až po proschnutí horní vrstvy), občasné otírání prachu z listů.</p>
+
+    <label for="tip2">Světlo ☀️</label>
+    <input type="checkbox" id="tip2">
+    <p>Většině rostlin svědčí světlé místo bez přímého slunce, stínomilné druhy</p>
+
+    <label for="tip3">Vzduch 💧</label>
+    <input type="checkbox" id="tip3">
+    <p>Zejména v zimě během topné sezóny rostliny ocení rosení nebo zvlhčovač vzduchu.</p>
+
+  </div>
+
+</section>
+
+</body>
+<footer>
+    <a href="index.html">zpatky na hl. stranu</a>
+</footer>
+</html>

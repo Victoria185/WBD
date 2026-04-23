@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaktusy</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #bbcebe;
+            color: #2e4d2c;
+        }
+
+        header {
+            background-color: #8a9e8a;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            padding: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        section.card {
+            background-color: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* 👉 JEN druhá karta (Oblíbené druhy) */
+        section.card:nth-of-type(2) {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        section.card:nth-of-type(2) img {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            flex-shrink: 0;
+        }
+
+        section.card ul {
+            list-style-type: circle;
+        }
+
+        footer {
+            text-decoration: none;
+            text-align: center;
+            padding: 12px;
+            background: #8a9e8a;
+            color: rgb(255, 255, 255);
+            margin-top: 20px;
+        }
+
+        footer a{
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Kaktusy🌵</h1>
+</header>
+
+<div class="container">
+
+    <section class="card">
+        <h2>O kaktusech</h2>
+        <p>
+            je čeleď dvouděložných rostlin z řádu hvozdíkotvaré. Jsou to vytrvalé rostliny se sukulentními stonky specifické stavby. Většina druhů nemá zelené listy, ty se přeměnily v trny. Květy mají mnoho okvětních lístků i tyčinek. Plodem je bobule.
+            Kaktusy zahrnují asi 1900 druhů ve 127 rodech. S výjimkou jediného druhu ripsalisu pocházejí výhradně z Ameriky, kde jsou rozšířeny od Kanady až po Patagonii. Největší počet druhů se vyskytuje v oblasti jihozápadu USA a severozápadu Mexika a také v jihoamerických Andách.
+        </p>
+    </section>
+
+    <section class="card">
+        <div>
+            <h2>Oblíbené druhy</h2>
+            <ul>
+                <li>Opuncie</li>
+                <li>Echinopsis</li>
+                <li>Mammillaria</li>
+                <li>Echinokaktus Grusonův</li>
+                <li>Vánoční kaktus</li>
+                <li>Hvězdnatý kaktus</li>
+                <li>Cereus peruvianus</li>
+                <li>Parodia magnifica</li>
+                <li>Gymnocalycium</li>
+                <li>Cleistocactus strausii</li>
+            </ul>
+        </div>
+
+        <img src="https://www.bydleniprokazdeho.cz/images/article/content/%C4%8Cl%C3%A1nky-zahrada/vse-o-pestovani-sukulenty-kaktusy-1.webp" alt="Kaktus">
+    </section>
+
+    <section class="card">
+        <h2>Jak se starat o kaktusy</h2>
+        <p>
+            Péče o kaktusy vyžaduje především hodně světla, propustný substrát a střídmou zálivku. Přes léto kaktusy zalévejte cca 1x za 14 dní (až po vyschnutí substrátu), ideálně je letněte venku na slunci. Klíčem k úspěchu je zimní klid (listopad–březen) na chladném a světlém místě (8–15 °C), kdy se nezalévají, aby kvetly. <br>
+        <br><strong>Základní pravidla péče:</strong><br>
+        <br><strong>Světlo:</strong> Umístěte je na nejsvětlejší, nejlépe jižní nebo východní okno. Nedostatek světla způsobuje vytahování a slábnutí kaktusu.
+        <br><strong>Zálivka:</strong> Nejvíce vody potřebují od jara do léta. Vždy nechte substrát mezi zálivkami úplně vyschnout. Voda by neměla stát v podmisce.
+        <br><strong>Substrát a květináč:</strong> Používejte speciální substrát pro kaktusy, který je písčitý a dobře propustný. Květináč musí mít drenážní otvory.
+        <br><strong>Zimování:</strong> Od října/listopadu do března kaktusy přestaňte zalévat a umístěte je do chladu (5–15 °C).
+        <br><strong>Hnojení:</strong> Přihnojujte pouze v období růstu (jaro–léto).
+        <br><strong>Nejčastější chyby:</strong>
+        <br><strong>Přelévání:</strong> Způsobuje uhnívání kořenů a těla kaktusu.
+        <br><strong>Nedostatek světla:</strong> Rostlina je tenká a bledá.
+        <br><strong>Zalévání v zimě:</strong> Kaktus v chladu a vlhku uhnije.
+        </p>
+    </section>
+
+</div>
+
+</body>
+<footer>
+    <a href="index.html">zpatky</a>
+</footer>
+</html>
